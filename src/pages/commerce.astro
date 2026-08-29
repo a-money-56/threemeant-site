@@ -1,0 +1,68 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = "Commerce Général, Import-Export et Location d'Engins | THREEMEANT";
+const pageDesc = "Importation et exportation d'équipements, location d'engins de construction et vente de matériaux de qualité au Cameroun.";
+---
+
+<Layout title={pageTitle} description={pageDesc}>
+  <!-- Hero avec image de fond -->
+  <section class="relative py-40 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80" 
+        alt="Commerce et logistique" 
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-primary-dark/90 via-primary/80 to-primary-dark/90"></div>
+    </div>
+    <div class="container-custom relative z-10 text-center text-white" data-aos="fade-up">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4 drop-shadow-lg">Commerce Général</h1>
+      <p class="text-xl text-gray-200 max-w-3xl mx-auto drop-shadow-md">Votre partenaire fiable pour l'approvisionnement en équipements et matériaux de construction.</p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-neutral-lighter">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-display font-bold text-neutral mb-6">Nos Services Commerciaux</h2>
+          <div class="space-y-6">
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-bold text-primary mb-2">Import / Export</h3>
+              <p class="text-gray-600">Sourcing et livraison d'équipements industriels et de pièces détachées pour le BTP et l'agriculture à l'international.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-bold text-primary mb-2">Location d'Engins</h3>
+              <p class="text-gray-600">Mise à disposition d'engins de chantier (pelleteuses, bulldozers, camions, compacteurs) avec ou sans opérateur qualifié.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-bold text-primary mb-2">Vente de Matériaux</h3>
+              <p class="text-gray-600">Fourniture de ciment, fer à béton, agrégats et produits pétroliers dérivés de première qualité pour vos chantiers.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-bold text-primary mb-2">Distribution</h3>
+              <p class="text-gray-600">Import et distribution de produits pétroliers et dérivés pour les industries et les particuliers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-xl" data-aos="fade-left">
+          <img 
+            src="/images/engins-chantier.webp" 
+            alt="Engins et matériaux de construction THREEMEANT" 
+            class="w-full h-96 object-cover"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-secondary text-white text-center">
+    <div class="container-custom" data-aos="zoom-in">
+      <h2 class="text-3xl font-display font-bold mb-4">Besoin d'équipements ou de matériaux ?</h2>
+      <p class="mb-8 text-lg">Contactez notre service commercial pour un devis rapide.</p>
+      <a href="/contact" class="bg-white text-secondary hover:bg-gray-100 font-bold px-8 py-3 rounded-lg transition-all shadow-lg inline-block">Nous contacter</a>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,138 @@
+﻿---
+import logo from '../assets/images/logo.webp';
+
+const navLinks = [
+  { href: '/', label: 'Accueil' },
+  { href: '/etude-technique', label: 'Étude Technique' },
+  { href: '/travaux-btp', label: 'Travaux BTP' },
+  { href: '/commerce', label: 'Commerce Général' },
+  { href: '/realisations', label: 'Réalisations' },
+  { href: '/contact', label: 'Contact' },
+];
+---
+
+<header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md transition-all duration-300" id="main-header">
+  <nav class="container-custom">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo avec effet hover -->
+      <a href="/" class="flex items-center group">
+        <img 
+          src="/images/logo.webp" 
+          alt="Logo THREEMEANT" 
+          class="h-14 w-auto transition-transform duration-300 group-hover:scale-105" 
+        />
+      </a>
+
+      <!-- Navigation Desktop avec effets -->
+      <div class="hidden lg:flex items-center space-x-1">
+        {navLinks.map((link) => (
+          <a 
+            href={link.href} 
+            class="nav-link relative px-4 py-2 text-neutral font-medium transition-colors duration-300 hover:text-primary"
+          >
+            {link.label}
+            <span class="nav-underline absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300"></span>
+          </a>
+        ))}
+        <a href="/contact" class="btn-primary ml-4">
+          Devis Gratuit
+        </a>
+      </div>
+
+      <!-- Menu Mobile Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 text-neutral hover:text-primary transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Navigation Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden pb-4">
+      <div class="flex flex-col space-y-2">
+        {navLinks.map((link) => (
+          <a 
+            href={link.href} 
+            class="mobile-link px-4 py-3 text-neutral hover:text-primary hover:bg-primary/5 rounded-lg transition-all duration-300 font-medium"
+          >
+            {link.label}
+          </a>
+        ))}
+        <a href="/contact" class="btn-primary text-center mt-4 mx-4">
+          Devis Gratuit
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Menu mobile toggle
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  menuBtn?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+
+  // Effet de soulignement au survol
+  const navLinks = document.querySelectorAll('.nav-link');
+  navLinks.forEach(link => {
+    const underline = link.querySelector('.nav-underline');
+    
+    link.addEventListener('mouseenter', () => {
+      underline.style.width = '100%';
+    });
+    
+    link.addEventListener('mouseleave', () => {
+      underline.style.width = '0';
+    });
+  });
+
+  // Effet de scroll sur le header
+  let lastScroll = 0;
+  const header = document.getElementById('main-header');
+  
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+    
+    if (currentScroll > 100) {
+      header.classList.add('shadow-lg');
+    } else {
+      header.classList.remove('shadow-lg');
+    }
+    
+    lastScroll = currentScroll;
+  });
+</script>
+
+<style>
+  /* Animation fluide des liens de navigation */
+  .nav-link {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .nav-underline {
+    transition: width 0.3s ease-out;
+  }
+  
+  /* Effet de fondu pour le menu mobile */
+  .mobile-link {
+    transform: translateX(-10px);
+    opacity: 0;
+    transition: all 0.3s ease-out;
+  }
+  
+  #mobile-menu:not(.hidden) .mobile-link {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(1) { transition-delay: 0.05s; }
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(2) { transition-delay: 0.1s; }
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(3) { transition-delay: 0.15s; }
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(4) { transition-delay: 0.2s; }
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(5) { transition-delay: 0.25s; }
+  #mobile-menu:not(.hidden) .mobile-link:nth-child(6) { transition-delay: 0.3s; }
+</style>

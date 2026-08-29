@@ -1,0 +1,72 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = "Étude Technique et Suivi des Travaux au Cameroun | THREEMEANT";
+const pageDesc = "Expertise en étude de faisabilité, aménagement hydroagricole, adduction d'eau potable et assainissement au Cameroun. Suivi et contrôle rigoureux.";
+---
+
+<Layout title={pageTitle} description={pageDesc}>
+  <!-- Hero avec image de fond -->
+  <section class="relative py-40 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80" 
+        alt="Étude technique sur chantier" 
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-primary-dark/90 via-primary/80 to-primary-dark/90"></div>
+    </div>
+    <div class="container-custom relative z-10 text-center text-white" data-aos="fade-up">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4 drop-shadow-lg">Étude Technique & Suivi</h1>
+      <p class="text-xl text-gray-200 max-w-3xl mx-auto drop-shadow-md">Des analyses rigoureuses pour garantir la viabilité et la qualité de vos projets d'infrastructure.</p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-neutral-lighter">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-display font-bold text-neutral mb-6">Nos Expertises</h2>
+          <ul class="space-y-4">
+            <li class="flex items-start space-x-3">
+              <svg class="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <div><strong class="text-neutral">Études de faisabilité :</strong><p class="text-gray-600">Analyse technique et économique préalable à tout projet BTP ou hydraulique.</p></div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <div><strong class="text-neutral">Aménagement hydroagricole :</strong><p class="text-gray-600">Conception de périmètres irrigués et gestion des ressources en eau.</p></div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <div><strong class="text-neutral">Adduction d'Eau Potable (AEP) :</strong><p class="text-gray-600">Études hydrauliques pour l'approvisionnement des zones urbaines et rurales.</p></div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <div><strong class="text-neutral">Assainissement :</strong><p class="text-gray-600">Solutions durables pour la gestion des eaux usées et pluviales.</p></div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <svg class="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <div><strong class="text-neutral">Énergies, Mines & Télécommunication :</strong><p class="text-gray-600">Suivi et contrôle des travaux dans ces secteurs stratégiques.</p></div>
+            </li>
+          </ul>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-xl" data-aos="fade-left">
+          <img 
+            src="/images/ingenieurs-terrain.webp" 
+            alt="Ingénieurs THREEMEANT sur le terrain" 
+            class="w-full h-80 object-cover"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-secondary text-white text-center">
+    <div class="container-custom" data-aos="zoom-in">
+      <h2 class="text-3xl font-display font-bold mb-4">Besoin d'une étude pour votre projet ?</h2>
+      <p class="mb-8 text-lg">Notre bureau d'études vous accompagne de la conception à la validation.</p>
+      <a href="/contact" class="bg-white text-secondary hover:bg-gray-100 font-bold px-8 py-3 rounded-lg transition-all shadow-lg inline-block">Demander un devis</a>
+    </div>
+  </section>
+</Layout>

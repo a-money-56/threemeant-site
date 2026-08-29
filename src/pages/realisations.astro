@@ -1,0 +1,91 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = "Nos Réalisations et Projets BTP au Cameroun | THREEMEANT";
+const pageDesc = "Découvrez nos projets réalisés : châteaux d'eau, aménagements hydroagricoles et travaux de génie civil au Cameroun.";
+
+const projets = [
+  { 
+    titre: "Château d'eau 500m", 
+    lieu: "Yaoundé, Cameroun", 
+    desc: "Construction en béton armé de 500 m sous 26 m de hauteur sur cuve. Système de télégestion suivi à distance.", 
+    img: "/images/chateau-eau.webp" 
+  },
+  { 
+    titre: "Périmètre Irrigué 1000ha", 
+    lieu: "Cameroun", 
+    desc: "Aménagement d'un périmètre irrigué de type gravitaire pour les paysans sur une superficie de 1000 ha.", 
+    img: "/images/perimetre-irrigue.webp" 
+  },
+  { 
+    titre: "Aménagement 300ha Pomme de Terre", 
+    lieu: "Cameroun", 
+    desc: "Travaux d'aménagement d'un périmètre irrigué avec rampe pivotante pour la culture de pomme de terre sur 300 ha.", 
+    img: "/images/pomme-de-terre.webp" 
+  },
+  { 
+    titre: "Station de Traitement 200m/h", 
+    lieu: "Cameroun", 
+    desc: "Construction d'une station de traitement d'eau potable de 200m/h de type pulsator, équipée d'une salle de lavage et d'un accès à la surveillance.", 
+    img: "/images/station-traitement.webp" 
+  }
+];
+---
+
+<Layout title={pageTitle} description={pageDesc}>
+  <!-- Hero avec image de fond -->
+  <section class="relative py-40 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1590059390239-014f37616f68?auto=format&fit=crop&w=1920&q=80" 
+        alt="Réalisations THREEMEANT" 
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-neutral/95 via-neutral/85 to-neutral/95"></div>
+    </div>
+    <div class="container-custom relative z-10 text-center text-white" data-aos="fade-up">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4 drop-shadow-lg">Nos Réalisations</h1>
+      <p class="text-xl text-gray-300 max-w-3xl mx-auto drop-shadow-md">La concrétisation de notre engagement : Efficacité, Qualité, Loyauté.</p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-neutral-lighter">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {projets.map((projet, index) => (
+          <article class="card group" data-aos="fade-up" data-aos-delay={index * 100}>
+            <div class="relative overflow-hidden">
+              <img 
+                src={projet.img} 
+                alt={projet.titre} 
+                class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" 
+                loading="lazy" 
+              />
+              <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                <span class="text-white font-bold text-lg border-2 border-white px-6 py-2 rounded">Voir le projet</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-neutral mb-2">{projet.titre}</h3>
+              <p class="text-secondary font-semibold text-sm mb-2">{projet.lieu}</p>
+              <p class="text-gray-600">{projet.desc}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "THREEMEANT",
+    "image": "https://threemeant.cm/images/logo.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Yaoundé",
+      "addressCountry": "CM"
+    },
+    "telephone": "+237694439320"
+  })} />
+</Layout>

@@ -1,0 +1,161 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Accueil - Expert BTP, Mines et Commerce Général">
+  <!-- Hero Section avec image de fond -->
+  <section class="relative h-screen flex items-center justify-center overflow-hidden">
+    
+    <!-- Image de fond -->
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80" 
+        alt="Chantier BTP" 
+        class="w-full h-full object-cover"
+      />
+      <!-- Overlay sombre pour lisibilité -->
+      <div class="absolute inset-0 bg-gradient-to-br from-primary-dark/90 via-primary/80 to-primary-dark/90"></div>
+    </div>
+    
+    <!-- Contenu -->
+    <div class="container-custom relative z-10 text-center text-white" data-aos="fade-up">
+      <h1 class="text-5xl md:text-7xl font-display font-bold mb-6 leading-tight drop-shadow-lg">
+        THREEMEANT
+      </h1>
+      <p class="text-xl md:text-2xl mb-4 font-light drop-shadow-md">
+        Efficacité  Qualité  Loyauté
+      </p>
+      <p class="text-lg md:text-xl mb-12 max-w-3xl mx-auto text-gray-100 drop-shadow-md">
+        Étude technique, suivi et contrôle des travaux.<br/>
+        Expertise en BTP, mines, carrières et commerce général au Cameroun.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/contact" class="btn-secondary text-lg px-10 py-4 shadow-2xl">
+          Demander un Devis
+        </a>
+        <a href="/realisations" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold px-10 py-4 rounded-lg transition-all duration-300 border-2 border-white/30 hover:border-white">
+          Nos Réalisations
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-10">
+      <svg class="w-6 h-6 text-white drop-shadow-lg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Domaines d'intervention -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-4xl font-display font-bold text-neutral mb-4">
+          Nos Domaines d'Intervention
+        </h2>
+        <div class="w-24 h-1 bg-secondary mx-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Domaine 1 -->
+        <div class="card p-8" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-neutral mb-4">
+            Étude Technique & Suivi
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Études de faisabilité, aménagement hydroagricole, approvisionnement en eau potable et assainissement.
+          </p>
+          <a href="/etude-technique" class="text-secondary font-semibold hover:underline">
+            En savoir plus 
+          </a>
+        </div>
+
+        <!-- Domaine 2 -->
+        <div class="card p-8" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-neutral mb-4">
+            Travaux BTP, Mines & Carrières
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Construction de châteaux d'eau, aménagement de périmètres irrigués, routes et ouvrages d'art.
+          </p>
+          <a href="/travaux-btp" class="text-secondary font-semibold hover:underline">
+            En savoir plus 
+          </a>
+        </div>
+
+        <!-- Domaine 3 -->
+        <div class="card p-8" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-neutral mb-4">
+            Commerce Général
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Import/export d'équipements, location d'engins de construction, vente de matériaux.
+          </p>
+          <a href="/commerce" class="text-secondary font-semibold hover:underline">
+            En savoir plus 
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section-padding bg-neutral text-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="text-center" data-aos="zoom-in">
+          <div class="text-5xl font-bold text-secondary mb-2">500</div>
+          <div class="text-gray-400">m Capacité</div>
+        </div>
+        <div class="text-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="text-5xl font-bold text-secondary mb-2">1000</div>
+          <div class="text-gray-400">Hectares Aménagés</div>
+        </div>
+        <div class="text-center" data-aos="zoom-in" data-aos-delay="200">
+          <div class="text-5xl font-bold text-secondary mb-2">300</div>
+          <div class="text-gray-400">Ha Pomme de Terre</div>
+        </div>
+        <div class="text-center" data-aos="zoom-in" data-aos-delay="300">
+          <div class="text-5xl font-bold text-secondary mb-2">200</div>
+          <div class="text-gray-400">m/h Traitement</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-gradient-to-r from-secondary to-secondary-light">
+    <div class="container-custom text-center text-white" data-aos="fade-up">
+      <h2 class="text-4xl font-display font-bold mb-6">
+        Prêt à démarrer votre projet ?
+      </h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">
+        Contactez-nous pour un devis gratuit et personnalisé. Notre équipe d'experts est à votre disposition.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/contact" class="bg-white text-secondary hover:bg-gray-100 font-bold px-10 py-4 rounded-lg transition-all duration-300 shadow-xl">
+          Nous Contacter
+        </a>
+        <a href="tel:+237694439320" class="bg-secondary-dark hover:bg-secondary-darker text-white font-bold px-10 py-4 rounded-lg transition-all duration-300 border-2 border-white/30">
+          Appeler Maintenant
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

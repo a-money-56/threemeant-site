@@ -1,0 +1,71 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = "Travaux BTP, Mines et Carrières au Cameroun | THREEMEANT";
+const pageDesc = "Construction de châteaux d'eau en béton armé, aménagement de périmètres irrigués, routes et ouvrages d'art. Expertise terrain reconnue.";
+---
+
+<Layout title={pageTitle} description={pageDesc}>
+  <!-- Hero avec image de fond -->
+  <section class="relative py-40 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80" 
+        alt="Travaux BTP et construction" 
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-neutral/95 via-neutral/85 to-neutral/95"></div>
+    </div>
+    <div class="container-custom relative z-10 text-center text-white" data-aos="fade-up">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4 drop-shadow-lg">Travaux BTP, Mines & Carrières</h1>
+      <p class="text-xl text-gray-300 max-w-3xl mx-auto drop-shadow-md">Des infrastructures solides, construites dans le respect des normes et des délais.</p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
+        <div data-aos="fade-right">
+          <h2 class="text-3xl font-display font-bold text-neutral mb-6">Notre Savoir-Faire</h2>
+          <p class="text-gray-600 mb-4">THREEMEANT intervient sur des projets d'envergure dans le domaine du BTP, des mines et des carrières. Notre expertise couvre l'ensemble du cycle de construction, du terrassement à la finition.</p>
+          <p class="text-gray-600">Nous disposons d'équipes qualifiées et d'engins adaptés pour répondre aux exigences des chantiers les plus complexes.</p>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-xl" data-aos="fade-left">
+          <img 
+            src="/images/engins-chantier.webp" 
+            alt="Engins de chantier THREEMEANT" 
+            class="w-full h-80 object-cover"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="card p-6 border-t-4 border-primary" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-xl font-bold text-neutral mb-3">Châteaux d'Eau</h3>
+          <p class="text-gray-600 mb-4">Construction de châteaux d'eau en béton armé (ex: capacité 500m sous 26m de hauteur). Maîtrise des techniques de coffrage, de coulée et de télégestion.</p>
+        </div>
+        <div class="card p-6 border-t-4 border-secondary" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-xl font-bold text-neutral mb-3">Périmètres Irrigués</h3>
+          <p class="text-gray-600 mb-4">Aménagement de vastes zones agricoles (1000 ha de rizières, 300 ha de pomme de terre) avec systèmes d'irrigation gravitaire ou par rampe pivotante.</p>
+        </div>
+        <div class="card p-6 border-t-4 border-primary" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="text-xl font-bold text-neutral mb-3">Mines & Carrières</h3>
+          <p class="text-gray-600 mb-4">Travaux de terrassement, ouverture de pistes, et aménagement de sites d'extraction en respectant les normes environnementales et de sécurité.</p>
+        </div>
+        <div class="card p-6 border-t-4 border-secondary" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-xl font-bold text-neutral mb-3">Routes & Ouvrages d'Art</h3>
+          <p class="text-gray-600 mb-4">Construction et réhabilitation de routes, ponts et ouvrages d'art avec suivi technique rigoureux.</p>
+        </div>
+        <div class="card p-6 border-t-4 border-primary" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-xl font-bold text-neutral mb-3">Stations de Traitement</h3>
+          <p class="text-gray-600 mb-4">Construction de stations de traitement d'eau potable (ex: 200m/h type pulsator) avec salle de contrôle et surveillance qualité.</p>
+        </div>
+        <div class="card p-6 border-t-4 border-secondary" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="text-xl font-bold text-neutral mb-3">Latrines & Assainissement</h3>
+          <p class="text-gray-600 mb-4">Construction de latrines VIP en milieu scolaire avec rampes d'accès pour personnes handicapées.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
